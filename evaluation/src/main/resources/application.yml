@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: evaluation
+  mongodb:
+    uri: mongodb://localhost:27017/evaluation
+server:
+  port: 8080
+
+
